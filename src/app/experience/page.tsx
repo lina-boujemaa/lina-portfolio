@@ -1,5 +1,5 @@
-import Section from "@/compo/Section";
-import Badge from "@/compo/Badge";
+import Section from "@/components/Section";
+import Badge from "@/components/Badge";
 import { experience } from "@/content/experience";
 
 export default function ExperiencePage() {

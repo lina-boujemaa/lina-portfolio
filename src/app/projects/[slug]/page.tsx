@@ -1,4 +1,4 @@
-import Badge from "@/compo/Badge";
+import Badge from "@/components/Badge";
 import { projects } from "@/content/projects";
 import Link from "next/link";
 

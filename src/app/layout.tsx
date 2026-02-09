@@ -1,6 +1,6 @@
 import "./globals.css";
-import Navbar from "@/compo/Navbar";
-import Footer from "@/compo/Footer";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Lina Boujemaa — Software Engineer",

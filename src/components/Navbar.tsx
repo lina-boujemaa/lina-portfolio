@@ -7,6 +7,10 @@ const links = [
   { href: "/about", label: "About" },
   { href: "/resume", label: "Resume" },
   { href: "/contact", label: "Contact" },
+  { href: "/iaeste", label: "IAESTE" },
+  { href: "/basketball", label: "Basketball" },
+
+
 ];
 
 export default function Navbar() {

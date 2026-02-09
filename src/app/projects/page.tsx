@@ -1,5 +1,5 @@
-import Section from "@/compo/Section";
-import ProjectCard from "@/compo/ProjectCard";
+import Section from "@/components/Section";
+import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/content/projects";
 
 export default function ProjectsPage() {
